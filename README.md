@@ -11,6 +11,13 @@
 
 Runs one iOS Simulator action via `xcrun simctl`. Erase asks for confirmation first (it wipes the simulator's data). Stdlib only.
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="SimManager screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
