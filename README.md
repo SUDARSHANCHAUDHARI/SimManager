@@ -1,17 +1,34 @@
-# SimManager
+<h1 align="center">SimManager</h1>
 
-Menu-bar iOS Simulator control (SwiftBar/xbar plugin + helper). Boot / shutdown / erase / open,
-grouped by runtime. Erase asks for confirmation. Stdlib + `xcrun simctl`.
+<p align="center">Runs one iOS Simulator action via `xcrun simctl`. Erase asks for confirmation first (it wipes the simulator's…</p>
 
-## Install (SwiftBar)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white" alt="Python 3">
+  <img src="https://img.shields.io/badge/platform-macOS-000000?logo=apple" alt="macOS">
+  <img src="https://img.shields.io/badge/version-1.0-6f42c1" alt="Version 1.0">
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
+</p>
+
+Runs one iOS Simulator action via `xcrun simctl`. Erase asks for confirmation first (it wipes the simulator's data). Stdlib only.
+
+## Usage
+
 ```bash
-ln -sf "$PWD/simmanager.py" \
-  "$HOME/SUDARSHAN_CODE/sudarshan_repos/Config/AILaunchers/cockpit/plugins/simmanager.py"
+python3 simaction.py boot|shutdown|open|erase <UDID>
+python3 simaction.py --about
 ```
-Only `simmanager.py` goes in the plugin dir; it calls `simaction.py`.
 
-## Menu
-- 📱 (+ count of booted). Each simulator → Boot / Shutdown / Erase… (confirmed).
-- Open Simulator.
+## Requirements
 
-CLI: `python3 simaction.py boot|shutdown|open|erase <UDID>` · `--about`
+- Xcode command-line tools (`xcrun simctl`)
+- Xcode command-line tools (`xcrun`)
+
+## About
+
+**SimManager** v1.0 — part of the SudarshanTechLabs Tools collection.
+
+Author: Sudarshan Chaudhari · Company: SudarshanTechLabs  
+© 2026 SudarshanTechLabs. All rights reserved.  
+[sunny.sudarshan@gmail.com](mailto:sunny.sudarshan@gmail.com)
+
+Licensed under the [MIT License](LICENSE).
