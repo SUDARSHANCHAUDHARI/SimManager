@@ -11,6 +11,15 @@
 
 Runs one iOS Simulator action via `xcrun simctl`. Erase asks for confirmation first (it wipes the simulator's data). Stdlib only.
 
+## Installation
+
+Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+
+```bash
+git clone https://github.com/SUDARSHANCHAUDHARI/SimManager.git
+cd SimManager
+```
+
 ## Usage
 
 ```bash
@@ -22,6 +31,10 @@ python3 simaction.py --about
 
 - Xcode command-line tools (`xcrun simctl`)
 - Xcode command-line tools (`xcrun`)
+
+## Tools catalog
+
+Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
