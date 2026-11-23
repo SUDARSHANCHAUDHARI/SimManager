@@ -23,6 +23,12 @@ def runtime_label(key: str) -> str:
     return tail
 
 
+def menu_text(s) -> str:
+    # SwiftBar reads "|" as the start of params (shell=, param1=...) and a newline as a new
+    # item, so a simulator named "x | shell=..." would add its own menu action.
+    return str(s).replace("|", "¦").replace("\r", " ").replace("\n", " ")
+
+
 def devices():
     try:
         out = subprocess.run(["xcrun", "simctl", "list", "devices", "available", "--json"],
@@ -51,11 +57,13 @@ def main():
             state = d.get("state", "?")
             icon = "🟢" if state == "Booted" else "⚪️"
             udid = d.get("udid", "")
-            print(f"{icon} {d.get('name','?')}  ({state})")
-            action("Boot", "boot", udid)
-            action("Shutdown", "shutdown", udid)
-            action("Erase…", "erase", udid)
-            print(f"-- {d.get('name','?')} · {udid[:8]} | color=#8a8fa8")
+            name = menu_text(d.get("name", "?"))
+            print(f"{icon} {name}  ({menu_text(state)})")
+            if udid.replace("-", "").isalnum():
+                action("Boot", "boot", udid)
+                action("Shutdown", "shutdown", udid)
+                action("Erase…", "erase", udid)
+            print(f"-- {name} · {menu_text(udid[:8])} | color=#8a8fa8")
     print("---")
     print(f"Open Simulator | shell={PY} param1={HELPER} param2=open param3=- terminal=false")
     print("About SimManager")
