@@ -15,7 +15,7 @@ import json
 import subprocess
 
 ABOUT = ("\n  SimManager v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-         "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+         "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
 
 
 # A real device UDID only. simctl also takes "booted" and "all", which would hit
